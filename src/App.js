@@ -2225,7 +2225,7 @@ export default function App() {
       translate="no"
     >
       <h4 className="fw-bold mb-4 text-center text-primary border-bottom pb-2">
-        📋 汽車險報價系統
+        📋 汽車險報價系統(B2C)
       </h4>
 
       <div className="d-flex justify-content-between align-items-center mb-2">
